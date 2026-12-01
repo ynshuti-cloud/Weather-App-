@@ -4,9 +4,7 @@ SkyCue is a practical weather dashboard. A user searches for a city and receives
 
 **Live site:** `https://nshuti.tech/`  
 **Demo video (≤2 minutes):** `ADD_PUBLIC_VIDEO_URL_HERE`  
-**Repository:** `ADD_GITHUB_REPOSITORY_URL_HERE`
-
-> Replace the three placeholders above before submission. Do not submit a private repository or a video that requires sign-in.
+**Repository:** `https://github.com/ynshuti-cloud/Weather-App-`
 
 ## Features and rubric mapping
 
@@ -28,7 +26,7 @@ The app calls Open-Meteo over HTTPS. A small compatibility retry exists only for
 Prerequisite: Node.js 18 or later.
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ynshuti-cloud/Weather-App-
 cd weather-app
 npm install
 copy .env.example .env
@@ -51,7 +49,7 @@ The same release must run on each application server. Substitute the correct rep
 2. Clone the project, install production dependencies, and create its local environment file:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL /var/www/skycue
+   git clone https://github.com/ynshuti-cloud/Weather-App- /var/www/skycue
    cd /var/www/skycue
    npm ci --omit=dev
    cp .env.example .env
