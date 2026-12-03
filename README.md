@@ -3,7 +3,7 @@
 SkyCue is a practical weather dashboard. A user searches for a city and receives its current conditions plus a five-day forecast. The forecast can be sorted by date, warmest day, or highest chance of rain, which makes planning travel, outdoor events, and daily clothing easier.
 
 **Live site:** `https://nshuti.tech/`  
-**Demo video (≤2 minutes):** `ADD_PUBLIC_VIDEO_URL_HERE`  
+**Demo video (≤2 minutes):** `https://www.loom.com/share/2bfcfdfcd5bf4afc9a5347fa3d7bf35d`  
 **Repository:** `https://github.com/ynshuti-cloud/Weather-App-`
 
 ## Features and rubric mapping
